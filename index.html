@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e18">
+  <meta name="build" content="2026-12-10.3">
+  <title>Candlewick — An Interactive Short</title>
+  <link rel="stylesheet" href="styles.css?v=2026-12-10.3">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand">CANDLEWICK <span>AN INTERACTIVE SHORT</span></div>
+      <div class="build" id="build-label">BUILD 2026-12-10.1</div>
+    </header>
+
+    <section class="stage-wrap" aria-label="Animated film">
+      <canvas id="film" width="960" height="540" aria-label="Candlewick animated scene"></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="hud">
+        <div class="wax-track" aria-label="Wick's remaining wax"><span id="wax-bar"></span></div>
+        <span id="wax-label">WAX 100%</span>
+      </div>
+      <div class="caption" id="caption" aria-live="polite">A library after midnight.</div>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow">A TALE IN FLICKERING LIGHT</p>
+          <h1 id="panel-title">Candlewick</h1>
+          <p id="panel-copy">A tiny flame. A very long way home.</p>
+          <button id="start-button" type="button">Begin the film</button>
+          <p class="hint">Use the touchpad or keyboard. Headphones optional.</p>
+        </div>
+      </div>
+      <div class="choice-layer" id="choice-layer" hidden>
+        <div class="choice-panel">
+          <p class="eyebrow" id="choice-kicker">THE SHADOWS ARE MOVING</p>
+          <h2 id="choice-title">What should Wick do?</h2>
+          <p id="choice-copy">The corridor seems to breathe.</p>
+          <div class="choice-buttons">
+            <button type="button" data-choice="flare">FLARE — face the dark</button>
+            <button type="button" data-choice="dim">DIM — slip past quietly</button>
+          </div>
+          <div class="countdown"><span id="countdown-bar"></span></div>
+          <p class="hint">Choose quickly, or Wick will dim and keep moving.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Three choices · Two endings</span>
+      <span>Press <kbd>Space</kbd> to begin · <kbd>F</kbd> flare · <kbd>D</kbd> dim</span>
+    </footer>
+    <p class="status" id="status" role="status"></p>
+  </main>
+  <script src="game.js?v=2026-12-10.3" defer></script>
+</body>
+</html>
